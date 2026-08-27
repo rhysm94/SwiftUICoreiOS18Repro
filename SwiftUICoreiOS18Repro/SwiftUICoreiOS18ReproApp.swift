@@ -6,14 +6,18 @@
 //
 
 import App
+import AppX
 import SwiftUI
 
 @main
 struct SwiftUICoreiOS18ReproApp: App {
   var body: some Scene {
     WindowGroup {
-      Thing()
-        .padding()
+      VStack {
+        Thing()
+        Thing2()
+      }
+      .padding()
     }
   }
 }

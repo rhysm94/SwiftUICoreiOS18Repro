@@ -9,6 +9,8 @@
 /* Begin PBXBuildFile section */
 		911A71123040B8960066C150 /* App.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 911A710C3040B8960066C150 /* App.framework */; };
 		911A71133040B8960066C150 /* App.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 911A710C3040B8960066C150 /* App.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		912B0C103040C645002DC6F6 /* AppX.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 912B0C0A3040C645002DC6F6 /* AppX.framework */; };
+		912B0C113040C645002DC6F6 /* AppX.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 912B0C0A3040C645002DC6F6 /* AppX.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -19,6 +21,13 @@
 			remoteGlobalIDString = 911A710B3040B8960066C150;
 			remoteInfo = App;
 		};
+		912B0C0E3040C645002DC6F6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 911A70F13040B6E00066C150 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 912B0C093040C645002DC6F6;
+			remoteInfo = AppX;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -28,6 +37,7 @@
 			dstSubfolder = Frameworks;
 			files = (
 				911A71133040B8960066C150 /* App.framework in Embed Frameworks */,
+				912B0C113040C645002DC6F6 /* AppX.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 		};
@@ -36,6 +46,7 @@
 /* Begin PBXFileReference section */
 		911A70F93040B6E00066C150 /* SwiftUICoreiOS18Repro.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftUICoreiOS18Repro.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		911A710C3040B8960066C150 /* App.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = App.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		912B0C0A3040C645002DC6F6 /* AppX.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AppX.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -49,6 +60,11 @@
 			path = App;
 			sourceTree = "<group>";
 		};
+		912B0C0B3040C645002DC6F6 /* AppX */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AppX;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,9 +72,15 @@
 			isa = PBXFrameworksBuildPhase;
 			files = (
 				911A71123040B8960066C150 /* App.framework in Frameworks */,
+				912B0C103040C645002DC6F6 /* AppX.framework in Frameworks */,
 			);
 		};
 		911A71093040B8960066C150 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		912B0C073040C645002DC6F6 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
 			);
@@ -71,6 +93,7 @@
 			children = (
 				911A70FB3040B6E00066C150 /* SwiftUICoreiOS18Repro */,
 				911A710D3040B8960066C150 /* App */,
+				912B0C0B3040C645002DC6F6 /* AppX */,
 				911A70FA3040B6E00066C150 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -80,6 +103,7 @@
 			children = (
 				911A70F93040B6E00066C150 /* SwiftUICoreiOS18Repro.app */,
 				911A710C3040B8960066C150 /* App.framework */,
+				912B0C0A3040C645002DC6F6 /* AppX.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -88,6 +112,11 @@
 
 /* Begin PBXHeadersBuildPhase section */
 		911A71073040B8960066C150 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			files = (
+			);
+		};
+		912B0C053040C645002DC6F6 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			files = (
 			);
@@ -108,6 +137,7 @@
 			);
 			dependencies = (
 				911A71113040B8960066C150 /* PBXTargetDependency */,
+				912B0C0F3040C645002DC6F6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				911A70FB3040B6E00066C150 /* SwiftUICoreiOS18Repro */,
@@ -136,6 +166,25 @@
 			productReference = 911A710C3040B8960066C150 /* App.framework */;
 			productType = "com.apple.product-type.framework";
 		};
+		912B0C093040C645002DC6F6 /* AppX */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 912B0C143040C645002DC6F6 /* Build configuration list for PBXNativeTarget "AppX" */;
+			buildPhases = (
+				912B0C053040C645002DC6F6 /* Headers */,
+				912B0C063040C645002DC6F6 /* Sources */,
+				912B0C073040C645002DC6F6 /* Frameworks */,
+				912B0C083040C645002DC6F6 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				912B0C0B3040C645002DC6F6 /* AppX */,
+			);
+			name = AppX;
+			productName = AppX;
+			productReference = 912B0C0A3040C645002DC6F6 /* AppX.framework */;
+			productType = "com.apple.product-type.framework";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -152,6 +201,9 @@
 					911A710B3040B8960066C150 = {
 						CreatedOnToolsVersion = 27.0;
 						LastSwiftMigration = 2700;
+					};
+					912B0C093040C645002DC6F6 = {
+						CreatedOnToolsVersion = 27.0;
 					};
 				};
 			};
@@ -171,6 +223,7 @@
 			targets = (
 				911A70F83040B6E00066C150 /* SwiftUICoreiOS18Repro */,
 				911A710B3040B8960066C150 /* App */,
+				912B0C093040C645002DC6F6 /* AppX */,
 			);
 		};
 /* End PBXProject section */
@@ -182,6 +235,11 @@
 			);
 		};
 		911A710A3040B8960066C150 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		912B0C083040C645002DC6F6 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
 			);
@@ -199,6 +257,11 @@
 			files = (
 			);
 		};
+		912B0C063040C645002DC6F6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -206,6 +269,11 @@
 			isa = PBXTargetDependency;
 			target = 911A710B3040B8960066C150 /* App */;
 			targetProxy = 911A71103040B8960066C150 /* PBXContainerItemProxy */;
+		};
+		912B0C0F3040C645002DC6F6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 912B0C093040C645002DC6F6 /* AppX */;
+			targetProxy = 912B0C0E3040C645002DC6F6 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -496,6 +564,82 @@
 			};
 			name = Release;
 		};
+		912B0C123040C645002DC6F6 /* Debug configuration for PBXNativeTarget "AppX" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RP3TV2HAFG;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = co.rhysmorgan.AppX;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		912B0C133040C645002DC6F6 /* Release configuration for PBXNativeTarget "AppX" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RP3TV2HAFG;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu17 gnu++20";
+				PRODUCT_BUNDLE_IDENTIFIER = co.rhysmorgan.AppX;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_INSTALL_MODULE = YES;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -520,6 +664,14 @@
 			buildConfigurations = (
 				911A71153040B8960066C150 /* Debug configuration for PBXNativeTarget "App" */,
 				911A71163040B8960066C150 /* Release configuration for PBXNativeTarget "App" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		912B0C143040C645002DC6F6 /* Build configuration list for PBXNativeTarget "AppX" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				912B0C123040C645002DC6F6 /* Debug configuration for PBXNativeTarget "AppX" */,
+				912B0C133040C645002DC6F6 /* Release configuration for PBXNativeTarget "AppX" */,
 			);
 			defaultConfigurationName = Release;
 		};
